@@ -1,0 +1,53 @@
+/* style.css */
+
+::selection {
+  background-color: #fab700;
+  color: #fff;
+}
+
+body {
+  font-family: sans-serif, serif;
+}
+
+/* Background image section */
+.background1 {
+  background: url(https://preview.colorlib.com/theme/carrental/img/header-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 500px;
+  position: relative;
+  z-index: 0;
+}
+
+/* Overlay on top of background image */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.p71{
+    background: url(https://preview.colorlib.com/theme/carrental/img/about-img.jpg.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.background2 {
+  background: url(https://preview.colorlib.com/theme/carrental/img/callaction-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 250px;
+  position: relative;
+  z-index: 0;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transparent Navbar with Background</title>
+
+  <!-- ✅ Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ✅ Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-100">
+
+  <!-- ✅ Transparent Navbar -->
+  <header class="bg-black/60 backdrop-blur-md shadow-md fixed top-0 w-full z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+
+        <!-- Logo -->
+        <div class="flex-shrink-0">
+          <a href="#">
+            <img class="h-8 w-auto" src="https://preview.colorlib.com/theme/carrental/img/logo.png" alt="Logo">
+          </a>
+        </div>
+
+        <!-- Hamburger Menu (Checkbox Hack) -->
+        <div class="md:hidden flex items-center">
+          <input type="checkbox" id="menu-toggle" class="hidden peer" />
+          <label for="menu-toggle" class="cursor-pointer">
+            <!-- Hamburger Icon -->
+            <svg class="w-6 h-6 text-white peer-checked:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <!-- Close Icon -->
+            <svg class="w-6 h-6 text-white hidden peer-checked:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </label>
+        </div>
+
+        <!-- Menu Items (Desktop) -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="#" class="text-white hover:text-green-400 font-medium">Home</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">About</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">Cars</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">Service</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">Team</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">Blog</a>
+          <a href="#" class="text-white hover:text-green-400 font-medium">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Menu Items (Mobile) -->
+      <div class="md:hidden peer-checked:flex flex-col items-start space-y-2 mt-4 hidden">
+        <a href="#" class="text-white hover:text-green-400 font-medium">Home</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">About</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">Cars</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">Service</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">Team</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">Blog</a>
+        <a href="#" class="text-white hover:text-green-400 font-medium">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ✅ Background Image Section -->
+  <div class="background1 mt-16"> <!-- Add margin-top to make space for fixed navbar -->
+    <div class="overlay">
+        <h6 class="text-white font-bold mb-3">THE ROYAL ESSENCE OF LIFE</h6>
+      <h1 class="text-white text-4xl font-bold mb-4">RELAXED JOURNEY EVER</h1>
+      <p class="text-white text-center font-lighter text-[13px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt <br>ut labore et dolore magna aliqua.</p>
+        <button class="text-white px-5 py-2 bg-[#fab700] mt-5 divide-[transparent] transition-all duration-[0.5s] hover:border-[1px] hover:divide-[#fab700] hover:bg-[transparent] hover:text-[white]">RENT CAR NOW</button>
+    </div>
+  </div>
+  
+
+  <div class="section2 mt-5">
+    <div class="row flex">
+        <div class="col-6 p71 w-[50%] h-[500px]">
+
+        </div>
+        <div class="col-6 w-[50%] my-auto ml-5">
+            <h1 class="text-[34px] font-[600] mb-3">Globally Connected <br>by Large Network</h1>
+            <p class="text-[#222222] text-[14px] mb-3">We are here to listen from you deliver exellence</p>
+            <p class="text-[#777777] text-[14px]">Lorem ipsum dolor sit amet, consectetur adipisicing <br>elit, sed do eiusmod tempor incididunt ut labore <br>et dolore magna aliqua. Ut enim ad minim. Lorem ipsum <br>dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+        </div>
+    </div>
+  </div>
+
+  <div class="section3 bg-[#fab700] h-[200px] text-black mt-5 flex justify-around items-center gap-4">
+    <div class="c1">
+        <h2 class="text-[46px] font-[700]">2536</h2>
+        <p class="text-[14px]">Projects Completed</p>
+    </div>
+    <div class="c1">
+        <h2 class="text-[46px] font-[700]">6784</h2>
+        <p class="text-[14px]">Really Happy Clients</p>
+    </div>
+    <div class="c1">
+        <h2 class="text-[46px] font-[700]">1059</h2>
+        <p class="text-[14px]">Total Tasks Completed</p>
+    </div>
+    <div class="c1">
+        <h2 class="text-[46px] font-[700]">2239</h2>
+        <p class="text-[14px]">Cups Of Coffee Taken</p>
+    </div>
+    <div class="c1">
+        <h2 class="text-[46px] font-[700]">435</h2>
+        <p class="text-[14px]">In House Professionals</p>
+    </div>
+  </div>
+
+  <div class="background2 text-white text-center">
+    <div class="overlay">
+        <h2 class="text-[36px] font-[600]">Experience Great Support</h2>
+        <p class="text-[14px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut <br>enim ad minim veniam, quis nostrud exercitation.</p>
+        <button class="px-5 py-2 bg-[#fab700] mt-5 divide-[transparent] transition-all duration-[0.5s] hover:border-[1px] hover:divide-[#fab700] hover:bg-[transparent] hover:text-[#fab700]">REACH OUR SUPPORT TEAM</button>
+    </div>
+  </div>
+  <div class="footer bg-[#04091e] text-center text-white py-3">
+    <p>Copyright ©2025 All rights reserved | This template is made with &hearts; by Colorlib</p>
+  </div>
+</body>
+</html>
